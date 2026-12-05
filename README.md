@@ -3,8 +3,10 @@
 **`Software Engineer`**
 
 **Computer Science** student at **UFSCar**, focused on building real-world projects and developing solid technical skills.
-I’m currently diving deep into fullstack development, while also exploring areas like cybersecurity and AI. I enjoy understanding how systems actually work, not just using them.
+I’m currently diving deep into fullstack development, while also exploring areas like cybersecurity and AI integration.
 Right now, I’m looking to gain experience through projects, collaborations, and real challenges.
+
+https://pedroparisi.dev
 
 ---
 
